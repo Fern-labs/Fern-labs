@@ -1,24 +1,27 @@
-# 💫 About Me:
+# 💫 About Me
+
+I'm working toward an entry-level IT role in help desk and NOC support. I'm building hands-on experience with Linux and networking, and I enjoy troubleshooting and figuring out why things break.
+
 **Current Focus**
 
-- Linux system administration and ricing on CachyOS
 - IT support and help desk preparation
-- Learning Python for scripting and automation
-- Digital art and illustration with Clip Studio Paint
+- Networking fundamentals for NOC roles
+- Linux system administration on CachyOS
+- Troubleshooting and documentation
 
 **Skills**
 
-- Linux administration and customization
-- Systems & Networking fundamentals
-- Digital illustration (Clip Studio Paint)
-- Programming in Python, GDScript
+- Linux administration and system configuration
+- Networking fundamentals (TCP/IP, DNS, DHCP)
+- Troubleshooting and problem solving
+- Technical documentation
 
 **Learning**
 
-- IT automation and scripting with Python
-- Advanced Linux workflows and system configuration
 - Networking and IT support fundamentals
-- Embedded systems and low level programming
+- Advanced Linux workflows and system configuration
+- Network monitoring and incident response basics
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Clip Studio Paint](https://img.shields.io/badge/ClipStudioPaint-%23CFD3D3.svg?style=for-the-badge&logo=ClipStudioPaint&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine)
+# 💻 Tech Stack
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
